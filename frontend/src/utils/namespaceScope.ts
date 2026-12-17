@@ -345,6 +345,7 @@ export function scopeRequestParams(
 const TRACE_BY_ID = [
 	/\/traces\/([0-9a-fA-F]{16,32})\/(waterfall|flamegraph|summary|aggregations|thread)\/?$/,
 	/\/traces\/flamegraph\/([0-9a-fA-F]{16,32})\/?$/,
+	/\/traces\/([0-9a-fA-F]{16,32})\/(highlights|spans(\/[0-9a-fA-F]{16}(\/(ancestors|children|descendants))?)?)\/?$/,
 ];
 const TRACE_LOOKBACK_MS = 31 * 24 * 60 * 60 * 1000;
 const traceChecks = new Map<string, Promise<boolean>>();

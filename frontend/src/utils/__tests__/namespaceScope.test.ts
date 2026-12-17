@@ -326,6 +326,14 @@ describe('scopeRequestBody', () => {
 		expect(traceIdFromPath('/api/v1/traces/flamegraph/94f423245638ebfa')).toBe(
 			'94f423245638ebfa',
 		);
+		expect(
+			traceIdFromPath(
+				'/api/v1/traces/94f423245638ebfa/spans/0123456789abcdef/ancestors',
+			),
+		).toBe('94f423245638ebfa');
+		expect(traceIdFromPath('/api/v1/traces/94f423245638ebfa/highlights')).toBe(
+			'94f423245638ebfa',
+		);
 		expect(traceIdFromPath('/api/v5/query_range')).toBeNull();
 	});
 
