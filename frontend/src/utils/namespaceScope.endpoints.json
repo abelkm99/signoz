@@ -251,6 +251,7 @@
 	"POST /api/v2/sessions/rotate": "unscoped",
 	"POST /api/v2/user_roles": "unscoped",
 	"POST /api/v2/users": "unscoped",
+	"POST /api/v2/variables/query": "unscoped",
 	"POST /api/v3/licenses": "unscoped",
 	"POST /api/v3/traces/{}/flamegraph": "trace-guard",
 	"POST /api/v4/licenses": "unscoped",
